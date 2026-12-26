@@ -2,8 +2,9 @@
 
 **Software, data, and AI engineer. I build the systems, and read what they say.**
 
-Boston, MA · MS Business Analytics, Northeastern University (Dec 2026) · BE Computer Engineering
-Open to software, data, and ML engineering roles from January 2027, anywhere in the US.
+Boston, MA · MS Business Analytics, Northeastern University (Dec 2026) · BE Computer Engineering, University of Mumbai
+Open to full-time software, data, and AI engineering roles from February 2027, anywhere in the US.
+F-1 OPT with the STEM extension: no sponsorship needed to start.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-manasnikte.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://manasnikte.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-manasnikte-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/manasnikte)
@@ -15,6 +16,21 @@ Open to software, data, and ML engineering roles from January 2027, anywhere in 
 
 I build software end to end: the web apps and APIs people use, the data pipelines behind them, and the AI and ML systems on top. For three years I built, shipped, and maintained web apps for paying clients, from the first requirements call to post-launch support. After that I built AWS data infrastructure as a data engineer. Today most of my work is LLM applications, agents, and applied ML.
 
+### Featured projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[Job Autopilot](https://github.com/ManasNikte/job-autopilot)** | Local AI job pipeline: sweeps ~160K postings from ~4,000 boards in ~4 minutes, filters with rules before any model call, screens with schema-validated Claude verdicts, and renders tailored PDFs. A person presses Submit. | Python, Flask, SQLite, Claude API, Chrome MV3 |
+| **[InterviewMax](https://github.com/ManasNikte/interviewmax)** · [live](https://manasnikte.github.io/interviewmax/) | Interview prep across 7 subjects: 140 lessons, each with a narrated 3D video, exercises, an assignment, and a LeetCode-style problem with hidden tests. | JavaScript, three.js, Pyodide, sql.js |
+| **[Computer-Use Automation](https://github.com/ManasNikte/computer-use-automation-system)** | An LLM learns a legacy UI once; production replays a versioned capability with no model in the loop, and a human can take over the live session. 97 tests. | Python, Playwright, LLM APIs |
+| **[corn-nir-drift](https://github.com/ManasNikte/corn-nir-drift)** | Tested Python package for spectral ML: PLS from scratch vs a PyTorch CNN, drift detection with 0% false alarms, and calibration transfer. | Python, PyTorch, scikit-learn |
+| **[NYC Taxi Lakehouse](https://github.com/ManasNikte/nyc-taxi-lakehouse-databricks)** | Bronze/silver/gold Lakehouse over 9.5M+ trips as a scheduled Databricks Workflow, with Delta time travel used to prove a real data fix. | Databricks, PySpark, Delta Lake |
+| **[Streaming Order Pipeline](https://github.com/ManasNikte/streaming-order-pipeline)** | Producer → Kafka-API broker → validating consumer → DuckDB, with a dead-letter table and a live dashboard. | Redpanda, Python, DuckDB, Docker |
+| **[Olist Analytics](https://github.com/ManasNikte/olist-dbt-snowflake-analytics)** | dbt on Snowflake: 9 raw tables modeled into a star schema with 33 passing data tests. | dbt, Snowflake, SQL |
+| **[Portfolio Genie](https://github.com/ManasNikte/portfolio-rag-chatbot)** · [live](https://manasportfolio.streamlit.app/) | RAG chatbot over my project READMEs, with function calling and cited sources. | LangChain, Chroma, Llama 3.3 |
+
+More in my [portfolio](https://manasnikte.netlify.app), including Heat Ledger, my MS capstone for an industry partner (private repository, client data under NDA).
+
 ### How I do it
 
 - **Cheap checks first.** Rules and validation run before a model, or a person, is ever needed.
@@ -22,15 +38,17 @@ I build software end to end: the web apps and APIs people use, the data pipeline
 - **Structured and testable.** LLM output comes back as validated JSON, results follow typed contracts, and the code ships with real test suites.
 - **People decide what matters.** Irreversible steps wait for human approval, and every system reports its status honestly.
 
-### Why I do it
+### Experience
 
-I like taking slow, repetitive work and turning it into a system that runs on its own, so people spend their time on the decisions only they can make. My favorite proof: a client liked the CRM I built for them enough to hire me onto their data team.
+- **Graduate Teaching Assistant**, Northeastern University (Sep 2025 – Dec 2026): supported 101 online students in Introduction to Business Analytics
+- **Data Engineer**, NM Infocom (Jan 2025 – Aug 2025): built AWS data infrastructure that merged 50+ sources and cut a 3-day processing cycle to under 10 minutes
+- **Full Stack Developer**, WitJab Technologies (Jan 2022 – Dec 2024): shipped 12+ production web apps for 15+ paying clients; one client liked its CRM enough to hire me onto its data team
 
-### Impact
+### Recognition
 
 - Published "OvaCare in Machine Learning" at the ICTMT-25 International Conference (Apr 2025)
 - First Prize, Nirmaan National Hackathon (Feb 2023)
-- President, Coding Club (Sep 2023 - April 2024)
+- President, Coding Club (Sep 2023 – Apr 2024)
 
 ---
 
@@ -40,6 +58,7 @@ I like taking slow, repetitive work and turning it into a system that runs on it
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -51,6 +70,7 @@ I like taking slow, repetitive work and turning it into a system that runs on it
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 **AI & ML**
