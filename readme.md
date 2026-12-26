@@ -2,8 +2,8 @@
 
 **Software, data, and AI engineer. I build the systems, and read what they say.**
 
-Boston, MA · MS Business Analytics, Northeastern University (Dec 2026) · BE Computer Engineering, University of Mumbai
-Open to full-time software, data, and AI engineering roles from February 2027, anywhere in the US.
+Boston, MA · MS Business Analytics, Northeastern University (Dec 2026) · BE Computer Engineering, University of Mumbai<br>
+Open to full-time software, data, and AI engineering roles from February 2027, anywhere in the US.<br>
 F-1 OPT with the STEM extension: no sponsorship needed to start.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-manasnikte.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://manasnikte.netlify.app)
